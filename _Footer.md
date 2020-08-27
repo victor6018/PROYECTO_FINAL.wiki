@@ -17,5 +17,7 @@ La base de datos tendrá 12 tablas:
 # FUNCIONAMIENTO DEL PROYECTO
 * El proyecto tendrá un login donde te podrás loguearte como estudiante y como docente.
 * Una vez dentro podrás ver tus cursos, perfil, notas, estado de matrícula, horario y generar reportes.
-* También podrás matricularte a los cursos disponibles y ver los docentes que tendrás a lo largo del ciclo. 
+* También podrás matricularte a los cursos disponibles y ver los docentes que tendrás a lo largo del ciclo.
+# link del hosting
+https://gestionacademica6018.000webhostapp.com/
 
