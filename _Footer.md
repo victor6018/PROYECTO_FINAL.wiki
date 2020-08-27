@@ -1,6 +1,6 @@
-DESCRIPCIÓN DEL PROYECTO 
+# DESCRIPCIÓN DEL PROYECTO# 
 El proyecto consistirá en un sistema académico estilo al siga web de una la unajma, pero dedicado a institutos.
-DESCRIPCIÓN DE LA BASE DE DATOS 
+# DESCRIPCIÓN DE LA BASE DE DATOS#  
 La base de datos tendrá 12 tablas:
 1.	Tabla administrador.
 2.	Tabla instituto.
@@ -14,7 +14,7 @@ La base de datos tendrá 12 tablas:
 10.	Tabla estudiante.
 11.	Tabla estado de pago.
 12.	Tabla tipo de pago.
-FUNCIONAMIENTO DEL PROYECTO
+# FUNCIONAMIENTO DEL PROYECTO# 
 •	El proyecto tendrá un login donde te podrás loguearte como estudiante y como docente.
 •	Una vez dentro podrás ver tus cursos, perfil, notas, estado de matrícula, horario y generar reportes.
 •	También podrás matricularte a los cursos disponibles y ver los docentes que tendrás a lo largo del ciclo. 
