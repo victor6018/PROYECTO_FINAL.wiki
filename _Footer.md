@@ -1,5 +1,5 @@
 # DESCRIPCIÓN DEL PROYECTO
-El proyecto consistirá en un sistema académico estilo al siga web de una la unajma, pero dedicado a institutos.
+El proyecto consistirá en un sistema académico estilo al siga web de la unajma, pero dedicado a institutos.
 # DESCRIPCIÓN DE LA BASE DE DATOS  
 La base de datos tendrá 12 tablas:
 1.	Tabla administrador.
