@@ -1,5 +1,7 @@
 # link del hosting
 https://gestionacademica6018.000webhostapp.com/
+* _si la primera no carga, use la segunda opcion_
+http://palomita123.tonohost.com
 * USUARIOS DE PRUEBA 
 * **USUARIO:** 1006620172
 * **CONTARSEÑA:** 123
