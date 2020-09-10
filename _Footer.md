@@ -1,12 +1,10 @@
 # link del hosting
 https://gestionacademica6018.000webhostapp.com/
 * USUARIOS DE PRUEBA 
-* USUARIO: 1006620172
-* CONTARSEÑA: 123
-* USUARIO 2 :1006920172
-* CONTRASEÑA:1234
-* USUARIO 3 : 1006720172
-* CONTRASEÑA:12345 
+* **USUARIO:** 1006620172
+* **CONTARSEÑA:** 123
+* **USUARIO 2** :1006920172
+* **CONTRASEÑA:**1234
 # DESCRIPCIÓN DEL PROYECTO
 El proyecto consistirá en un sistema académico estilo al siga web de la unajma, pero dedicado a institutos.
 # DESCRIPCIÓN DE LA BASE DE DATOS
