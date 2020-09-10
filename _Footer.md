@@ -1,6 +1,16 @@
+# link del hosting
+https://gestionacademica6018.000webhostapp.com/
+USUARIOS DE PRUEBA 
+USUARIO: 1006620172
+CONTARSEÑA: 123
+USUARIO 2 :1006920172
+CONTRASEÑA:1234
+USUARIO 3 : 1006720172
+CONTRASEÑA:12345 
 # DESCRIPCIÓN DEL PROYECTO
 El proyecto consistirá en un sistema académico estilo al siga web de la unajma, pero dedicado a institutos.
-# DESCRIPCIÓN DE LA BASE DE DATOS  
+# DESCRIPCIÓN DE LA BASE DE DATOS
+ 
 La base de datos tendrá 12 tablas:
 1.	Tabla administrador.
 2.	Tabla instituto.
@@ -18,6 +28,3 @@ La base de datos tendrá 12 tablas:
 * El proyecto tendrá un login donde te podrás loguearte como estudiante y como docente.
 * Una vez dentro podrás ver tus cursos, perfil, notas, estado de matrícula, horario y generar reportes.
 * También podrás matricularte a los cursos disponibles y ver los docentes que tendrás a lo largo del ciclo.
-# link del hosting
-https://gestionacademica6018.000webhostapp.com/
-
